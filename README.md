@@ -2,7 +2,11 @@
 
 ### 💻 Analista de Dados | São Paulo, BR
 
-Analista de dados com experiência em transformar dados em decisões estratégicas de negócio. Apaixonado por entender como dados podem gerar valor real para empresas.
+Analista de Dados com mais de 3 anos de experiência, atuando na geração de insights estratégicos e no suporte à tomada de decisão por meio de análises claras, precisas e orientadas ao negócio.
+
+Cursando graduação em Análise de Dados de Alta Performance pela Universidade Cruzeiro do Sul, com foco em especialização profissional em análise e ciência de dados.
+
+Atuo no desenvolvimento de soluções analíticas que impulsionam o desempenho das áreas de negócio, incluindo construção de KPIs estratégicos, análises descritivas, diagnósticas e prescritivas, automação de processos, modelagem de dados e suporte à inteligência operacional. Minha experiência inclui o uso de Power BI, SQL, Python e ambientes de dados como BigQuery e Databricks.
 
 ---
 
